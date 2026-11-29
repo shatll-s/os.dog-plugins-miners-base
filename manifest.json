@@ -370,7 +370,7 @@
     {
       "id": "srbminer",
       "name": "SRBMiner-Multi",
-      "latest": "3.9.1",
+      "latest": "3.9.2",
       "algos": [
         { "g": "ethash", "i": "ethash" },
         { "g": "etchash", "i": "etchash" },
@@ -438,9 +438,12 @@
         { "g": "randompcn", "i": "randompcn" },
         { "g": "randomzqvx", "i": "randomzqvx" },
         { "g": "sha256d_csd", "i": "sha256d_csd" },
-        { "g": "neb", "i": "neb" }
+        { "g": "neb", "i": "neb" },
+        { "g": "neb_kepler", "i": "neb_kepler" },
+        { "g": "neb_tess", "i": "neb_tess" }
       ],
       "versions": {
+        "3.9.2": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/srbminer-3.9.2.tar.gz",
         "3.9.1": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/srbminer-3.9.1.tar.gz",
         "3.9.0": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/srbminer-3.9.0.tar.gz",
         "3.8.9": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/srbminer-3.8.9.tar.gz",
@@ -596,6 +599,10 @@
         },
         "3.9.1": {
           "neb": 1.5
+        },
+        "3.9.2": {
+          "neb_kepler": 1.5,
+          "neb_tess": 1.5
         }
       }
     },
