@@ -239,7 +239,8 @@
         { "g": "cmfd", "i": "cmfd" },
         { "g": "vela", "i": "vela" },
         { "g": "sha3_256", "i": "sha3_256" },
-        { "g": "blake2b_prox", "i": "blake2b_prox" }
+        { "g": "blake2b_prox", "i": "blake2b_prox" },
+        { "g": "pearlhash", "i": "pearl" }
       ],
       "versions": {
         "0.22.2": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/nekominer-0.22.2.tar.gz",
