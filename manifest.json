@@ -6,7 +6,7 @@
     {
       "id": "bzminer",
       "name": "BzMiner",
-      "latest": "100.83",
+      "latest": "100.84",
       "algos": [
         { "g": "c29", "i": "c29" },
         { "g": "cn-heavy/0", "i": "cn-heavy/0" },
@@ -40,9 +40,13 @@
         { "g": "verushash", "i": "verus" },
         { "g": "janushash", "i": "warthog" },
         { "g": "xelishashv3", "i": "xelis" },
-        { "g": "bramring", "i": "bramring" }
+        { "g": "bramring", "i": "bramring" },
+        { "g": "bcbo", "i": "bcbo" },
+        { "g": "bitcoboost", "i": "bitcoboost" },
+        { "g": "x16rv2", "i": "x16rv2" }
       ],
       "versions": {
+        "100.84": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/bzminer-100.84.tar.gz",
         "100.83": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/bzminer-100.83.tar.gz",
         "100.82": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/bzminer-100.82.tar.gz",
         "100.81": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/bzminer-100.81.tar.gz",
@@ -92,6 +96,11 @@
         },
         "100.81": {
           "bramring": 0
+        },
+        "100.84": {
+          "bcbo": 1,
+          "bitcoboost": 1,
+          "x16rv2": 1
         }
       }
     },
@@ -307,7 +316,7 @@
     {
       "id": "onezerominer",
       "name": "OneZeroMiner",
-      "latest": "1.8.6",
+      "latest": "1.8.7",
       "algos": [
         { "g": "dynex", "i": "dynex" },
         { "g": "xelishashv3", "i": "xelishashv3" },
@@ -319,6 +328,7 @@
         { "g": "noid", "i": "poseidon2b" }
       ],
       "versions": {
+        "1.8.7": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/onezerominer-1.8.7.tar.gz",
         "1.8.6": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/onezerominer-1.8.6.tar.gz",
         "1.8.5": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/onezerominer-1.8.5.tar.gz",
         "1.8.4": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/onezerominer-1.8.4.tar.gz",
@@ -362,7 +372,7 @@
     {
       "id": "srbminer",
       "name": "SRBMiner-Multi",
-      "latest": "3.9.0",
+      "latest": "3.9.2",
       "algos": [
         { "g": "ethash", "i": "ethash" },
         { "g": "etchash", "i": "etchash" },
@@ -429,9 +439,14 @@
         { "g": "randomdrgx", "i": "randomdrgx" },
         { "g": "randompcn", "i": "randompcn" },
         { "g": "randomzqvx", "i": "randomzqvx" },
-        { "g": "sha256d_csd", "i": "sha256d_csd" }
+        { "g": "sha256d_csd", "i": "sha256d_csd" },
+        { "g": "neb", "i": "neb" },
+        { "g": "neb_kepler", "i": "neb_kepler" },
+        { "g": "neb_tess", "i": "neb_tess" }
       ],
       "versions": {
+        "3.9.2": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/srbminer-3.9.2.tar.gz",
+        "3.9.1": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/srbminer-3.9.1.tar.gz",
         "3.9.0": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/srbminer-3.9.0.tar.gz",
         "3.8.9": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/srbminer-3.8.9.tar.gz",
         "3.8.8": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/srbminer-3.8.8.tar.gz",
@@ -583,6 +598,13 @@
         },
         "3.8.8": {
           "fishhash": 0
+        },
+        "3.9.1": {
+          "neb": 1.5
+        },
+        "3.9.2": {
+          "neb_kepler": 1.5,
+          "neb_tess": 1.5
         }
       }
     },
