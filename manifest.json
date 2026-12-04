@@ -8,150 +8,42 @@
       "name": "BzMiner",
       "latest": "100.84",
       "algos": [
-        {
-          "g": "c29",
-          "i": "c29"
-        },
-        {
-          "g": "cn-heavy/0",
-          "i": "cn-heavy/0"
-        },
-        {
-          "g": "cn-heavy/xhv",
-          "i": "cn-heavy/xhv"
-        },
-        {
-          "g": "cn-lite/0",
-          "i": "cn-lite/0"
-        },
-        {
-          "g": "cn-lite/1",
-          "i": "cn-lite/1"
-        },
-        {
-          "g": "cryptonight_turtle",
-          "i": "cn-pico"
-        },
-        {
-          "g": "cn-pico/tlo",
-          "i": "cn-pico/tlo"
-        },
-        {
-          "g": "cryptonight",
-          "i": "cn/0"
-        },
-        {
-          "g": "cryptonight_v7",
-          "i": "cn/1"
-        },
-        {
-          "g": "cryptonight_v8",
-          "i": "cn/2"
-        },
-        {
-          "g": "cn/ccx",
-          "i": "cn/ccx"
-        },
-        {
-          "g": "cn/double",
-          "i": "cn/double"
-        },
-        {
-          "g": "cn/fast",
-          "i": "cn/fast"
-        },
-        {
-          "g": "cryptonight_gpu",
-          "i": "cn/gpu"
-        },
-        {
-          "g": "cn/half",
-          "i": "cn/half"
-        },
-        {
-          "g": "cn/rto",
-          "i": "cn/rto"
-        },
-        {
-          "g": "cn/rwz",
-          "i": "cn/rwz"
-        },
-        {
-          "g": "cryptonight_upx2",
-          "i": "cn/upx2"
-        },
-        {
-          "g": "cn/xao",
-          "i": "cn/xao"
-        },
-        {
-          "g": "cn/zls",
-          "i": "cn/zls"
-        },
-        {
-          "g": "autolykos2",
-          "i": "ergo"
-        },
-        {
-          "g": "etchash",
-          "i": "etchash"
-        },
-        {
-          "g": "ethash",
-          "i": "ethash"
-        },
-        {
-          "g": "kawpow",
-          "i": "kawpow"
-        },
-        {
-          "g": "nexa",
-          "i": "nexa"
-        },
-        {
-          "g": "pearlhash",
-          "i": "pearl"
-        },
-        {
-          "g": "quantus",
-          "i": "quantus"
-        },
-        {
-          "g": "randomx",
-          "i": "randomx"
-        },
-        {
-          "g": "sha256d",
-          "i": "sha256d"
-        },
-        {
-          "g": "verushash",
-          "i": "verus"
-        },
-        {
-          "g": "janushash",
-          "i": "warthog"
-        },
-        {
-          "g": "xelishashv3",
-          "i": "xelis"
-        },
-        {
-          "g": "bramring",
-          "i": "bramring"
-        },
-        {
-          "g": "bcbo",
-          "i": "bcbo"
-        },
-        {
-          "g": "bitcoboost",
-          "i": "bitcoboost"
-        },
-        {
-          "g": "x16rv2",
-          "i": "x16rv2"
-        }
+        { "g": "c29", "i": "c29" },
+        { "g": "cn-heavy/0", "i": "cn-heavy/0" },
+        { "g": "cn-heavy/xhv", "i": "cn-heavy/xhv" },
+        { "g": "cn-lite/0", "i": "cn-lite/0" },
+        { "g": "cn-lite/1", "i": "cn-lite/1" },
+        { "g": "cryptonight_turtle", "i": "cn-pico" },
+        { "g": "cn-pico/tlo", "i": "cn-pico/tlo" },
+        { "g": "cryptonight", "i": "cn/0" },
+        { "g": "cryptonight_v7", "i": "cn/1" },
+        { "g": "cryptonight_v8", "i": "cn/2" },
+        { "g": "cn/ccx", "i": "cn/ccx" },
+        { "g": "cn/double", "i": "cn/double" },
+        { "g": "cn/fast", "i": "cn/fast" },
+        { "g": "cryptonight_gpu", "i": "cn/gpu" },
+        { "g": "cn/half", "i": "cn/half" },
+        { "g": "cn/rto", "i": "cn/rto" },
+        { "g": "cn/rwz", "i": "cn/rwz" },
+        { "g": "cryptonight_upx2", "i": "cn/upx2" },
+        { "g": "cn/xao", "i": "cn/xao" },
+        { "g": "cn/zls", "i": "cn/zls" },
+        { "g": "autolykos2", "i": "ergo" },
+        { "g": "etchash", "i": "etchash" },
+        { "g": "ethash", "i": "ethash" },
+        { "g": "kawpow", "i": "kawpow" },
+        { "g": "nexa", "i": "nexa" },
+        { "g": "pearlhash", "i": "pearl" },
+        { "g": "quantus", "i": "quantus" },
+        { "g": "randomx", "i": "randomx" },
+        { "g": "sha256d", "i": "sha256d" },
+        { "g": "verushash", "i": "verus" },
+        { "g": "janushash", "i": "warthog" },
+        { "g": "xelishashv3", "i": "xelis" },
+        { "g": "bramring", "i": "bramring" },
+        { "g": "bcbo", "i": "bcbo" },
+        { "g": "bitcoboost", "i": "bitcoboost" },
+        { "g": "x16rv2", "i": "x16rv2" }
       ],
       "versions": {
         "100.84": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/bzminer-100.84.tar.gz",
@@ -217,110 +109,32 @@
       "name": "lolMiner",
       "latest": "1.98a",
       "algos": [
-        {
-          "g": "ethash",
-          "i": "ETHASH"
-        },
-        {
-          "g": "etchash",
-          "i": "ETCHASH"
-        },
-        {
-          "g": "autolykos2",
-          "i": "AUTOLYKOS2"
-        },
-        {
-          "g": "beamhash3",
-          "i": "BEAM-III"
-        },
-        {
-          "g": "equihash144_5",
-          "i": "EQUI144_5"
-        },
-        {
-          "g": "flux",
-          "i": "FLUX"
-        },
-        {
-          "g": "octopus",
-          "i": "OCTOPUS"
-        },
-        {
-          "g": "fishhash",
-          "i": "FISHHASH"
-        },
-        {
-          "g": "karlsenhashv2",
-          "i": "KARLSENV2"
-        },
-        {
-          "g": "nexa",
-          "i": "NEXA"
-        },
-        {
-          "g": "radiant",
-          "i": "RADIANT"
-        },
-        {
-          "g": "sha3x",
-          "i": "SHA3X"
-        },
-        {
-          "g": "aleph",
-          "i": "ALEPH"
-        },
-        {
-          "g": "cuckoocycle",
-          "i": "C29AE"
-        },
-        {
-          "g": "cuckaroo30",
-          "i": "C30CTX"
-        },
-        {
-          "g": "cuckatoo31",
-          "i": "C31"
-        },
-        {
-          "g": "cuckatoo32",
-          "i": "C32"
-        },
-        {
-          "g": "cuckaroo29",
-          "i": "CR29"
-        },
-        {
-          "g": "equihash144_5_excc",
-          "i": "EQUI144_5_EXCC"
-        },
-        {
-          "g": "equihash192_7",
-          "i": "EQUI192_7"
-        },
-        {
-          "g": "equihash210_9",
-          "i": "EQUI210_9"
-        },
-        {
-          "g": "ethashb3",
-          "i": "ETHASHB3"
-        },
-        {
-          "g": "sha256ton",
-          "i": "GRAM"
-        },
-        {
-          "g": "pyrinhash",
-          "i": "PYRIN"
-        },
-        {
-          "g": "pyrinhashv2",
-          "i": "PYRINV2"
-        },
-        {
-          "g": "ubqhash",
-          "i": "UBQHASH"
-        }
+        { "g": "ethash", "i": "ETHASH" },
+        { "g": "etchash", "i": "ETCHASH" },
+        { "g": "autolykos2", "i": "AUTOLYKOS2" },
+        { "g": "beamhash3", "i": "BEAM-III" },
+        { "g": "equihash144_5", "i": "EQUI144_5" },
+        { "g": "flux", "i": "FLUX" },
+        { "g": "octopus", "i": "OCTOPUS" },
+        { "g": "fishhash", "i": "FISHHASH" },
+        { "g": "karlsenhashv2", "i": "KARLSENV2" },
+        { "g": "nexa", "i": "NEXA" },
+        { "g": "radiant", "i": "RADIANT" },
+        { "g": "sha3x", "i": "SHA3X" },
+        { "g": "aleph", "i": "ALEPH" },
+        { "g": "cuckoocycle", "i": "C29AE" },
+        { "g": "cuckaroo30", "i": "C30CTX" },
+        { "g": "cuckatoo31", "i": "C31" },
+        { "g": "cuckatoo32", "i": "C32" },
+        { "g": "cuckaroo29", "i": "CR29" },
+        { "g": "equihash144_5_excc", "i": "EQUI144_5_EXCC" },
+        { "g": "equihash192_7", "i": "EQUI192_7" },
+        { "g": "equihash210_9", "i": "EQUI210_9" },
+        { "g": "ethashb3", "i": "ETHASHB3" },
+        { "g": "sha256ton", "i": "GRAM" },
+        { "g": "pyrinhash", "i": "PYRIN" },
+        { "g": "pyrinhashv2", "i": "PYRINV2" },
+        { "g": "ubqhash", "i": "UBQHASH" }
       ],
       "versions": {
         "1.98a": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/lolminer-1.98a.tar.gz",
@@ -378,74 +192,23 @@
       "name": "miniZ",
       "latest": "2.5e3",
       "algos": [
-        {
-          "g": "equihash144_5",
-          "i": "144,5"
-        },
-        {
-          "g": "beamhash3",
-          "i": "144,5s"
-        },
-        {
-          "g": "equihash192_7",
-          "i": "192,7"
-        },
-        {
-          "g": "equihash210_9",
-          "i": "210,9"
-        },
-        {
-          "g": "kawpow",
-          "i": "kawpow"
-        },
-        {
-          "g": "meowpow",
-          "i": "MeowPow"
-        },
-        {
-          "g": "firopow",
-          "i": "firopow"
-        },
-        {
-          "g": "meraki",
-          "i": "meraki"
-        },
-        {
-          "g": "fishhash",
-          "i": "fishhash"
-        },
-        {
-          "g": "octopus",
-          "i": "octopus"
-        },
-        {
-          "g": "etchash",
-          "i": "etc"
-        },
-        {
-          "g": "ethash",
-          "i": "ethash"
-        },
-        {
-          "g": "progpow",
-          "i": "progpow"
-        },
-        {
-          "g": "ubqhash",
-          "i": "ubqhash"
-        },
-        {
-          "g": "ethashb3",
-          "i": "ethashb3"
-        },
-        {
-          "g": "karlsenhashv2",
-          "i": "karlsenhashv2"
-        },
-        {
-          "g": "nxlhash",
-          "i": "nxlhash"
-        }
+        { "g": "equihash144_5", "i": "144,5" },
+        { "g": "beamhash3", "i": "144,5s" },
+        { "g": "equihash192_7", "i": "192,7" },
+        { "g": "equihash210_9", "i": "210,9" },
+        { "g": "kawpow", "i": "kawpow" },
+        { "g": "meowpow", "i": "MeowPow" },
+        { "g": "firopow", "i": "firopow" },
+        { "g": "meraki", "i": "meraki" },
+        { "g": "fishhash", "i": "fishhash" },
+        { "g": "octopus", "i": "octopus" },
+        { "g": "etchash", "i": "etc" },
+        { "g": "ethash", "i": "ethash" },
+        { "g": "progpow", "i": "progpow" },
+        { "g": "ubqhash", "i": "ubqhash" },
+        { "g": "ethashb3", "i": "ethashb3" },
+        { "g": "karlsenhashv2", "i": "karlsenhashv2" },
+        { "g": "nxlhash", "i": "nxlhash" }
       ],
       "versions": {
         "2.5e3": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/miniz-2.5e3-2.tar.gz"
@@ -474,54 +237,22 @@
     {
       "id": "nekominer",
       "name": "nekominer",
-      "latest": "0.22.3",
+      "latest": "0.22.8",
       "algos": [
-        {
-          "g": "quantus",
-          "i": "quantus"
-        },
-        {
-          "g": "btxv4",
-          "i": "btxv4"
-        },
-        {
-          "g": "equihash192_7",
-          "i": "equihash192_7"
-        },
-        {
-          "g": "equihash144_5",
-          "i": "equihash144_5"
-        },
-        {
-          "g": "argon2id_exfer",
-          "i": "exfer"
-        },
-        {
-          "g": "poscan",
-          "i": "poscan"
-        },
-        {
-          "g": "cmfd",
-          "i": "cmfd"
-        },
-        {
-          "g": "vela",
-          "i": "vela"
-        },
-        {
-          "g": "sha3_256",
-          "i": "sha3_256"
-        },
-        {
-          "g": "blake2b_prox",
-          "i": "blake2b_prox"
-        },
-        {
-          "g": "pearlhash",
-          "i": "pearl"
-        }
+        { "g": "quantus", "i": "quantus" },
+        { "g": "btxv4", "i": "btxv4" },
+        { "g": "equihash192_7", "i": "equihash192_7" },
+        { "g": "equihash144_5", "i": "equihash144_5" },
+        { "g": "argon2id_exfer", "i": "exfer" },
+        { "g": "poscan", "i": "poscan" },
+        { "g": "cmfd", "i": "cmfd" },
+        { "g": "vela", "i": "vela" },
+        { "g": "sha3_256", "i": "sha3_256" },
+        { "g": "blake2b_prox", "i": "blake2b_prox" },
+        { "g": "pearlhash", "i": "pearl" }
       ],
       "versions": {
+        "0.22.8": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/nekominer-0.22.8.tar.gz",
         "0.22.3": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/nekominer-0.22.3.tar.gz",
         "0.22.2": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/nekominer-0.22.2.tar.gz",
         "0.21.4": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/nekominer-0.21.4.tar.gz",
@@ -589,38 +320,14 @@
       "name": "OneZeroMiner",
       "latest": "1.8.7",
       "algos": [
-        {
-          "g": "dynex",
-          "i": "dynex"
-        },
-        {
-          "g": "xelishashv3",
-          "i": "xelishashv3"
-        },
-        {
-          "g": "cryptix_ox8",
-          "i": "cryptix_ox8"
-        },
-        {
-          "g": "qhash",
-          "i": "qhash"
-        },
-        {
-          "g": "quantus",
-          "i": "quantus"
-        },
-        {
-          "g": "zil",
-          "i": "zilliqa"
-        },
-        {
-          "g": "pearlhash",
-          "i": "pearlhash"
-        },
-        {
-          "g": "noid",
-          "i": "poseidon2b"
-        }
+        { "g": "dynex", "i": "dynex" },
+        { "g": "xelishashv3", "i": "xelishashv3" },
+        { "g": "cryptix_ox8", "i": "cryptix_ox8" },
+        { "g": "qhash", "i": "qhash" },
+        { "g": "quantus", "i": "quantus" },
+        { "g": "zil", "i": "zilliqa" },
+        { "g": "pearlhash", "i": "pearlhash" },
+        { "g": "noid", "i": "poseidon2b" }
       ],
       "versions": {
         "1.8.7": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/onezerominer-1.8.7.tar.gz",
@@ -653,26 +360,11 @@
       "name": "rgminer",
       "latest": "1.1.7",
       "algos": [
-        {
-          "g": "pearlhash",
-          "i": "pearl"
-        },
-        {
-          "g": "quantus",
-          "i": "quantus"
-        },
-        {
-          "g": "proxima",
-          "i": "proxima"
-        },
-        {
-          "g": "noid",
-          "i": "noid"
-        },
-        {
-          "g": "nock-zk",
-          "i": "nock-zk"
-        }
+        { "g": "pearlhash", "i": "pearl" },
+        { "g": "quantus", "i": "quantus" },
+        { "g": "proxima", "i": "proxima" },
+        { "g": "noid", "i": "noid" },
+        { "g": "nock-zk", "i": "nock-zk" }
       ],
       "versions": {
         "1.1.7": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/rgminer-1.1.7.tar.gz",
@@ -684,282 +376,75 @@
       "name": "SRBMiner-Multi",
       "latest": "3.9.2",
       "algos": [
-        {
-          "g": "ethash",
-          "i": "ethash"
-        },
-        {
-          "g": "etchash",
-          "i": "etchash"
-        },
-        {
-          "g": "autolykos2",
-          "i": "autolykos2"
-        },
-        {
-          "g": "kawpow",
-          "i": "kawpow"
-        },
-        {
-          "g": "meowpow",
-          "i": "meowpow"
-        },
-        {
-          "g": "fishhash",
-          "i": "fishhash"
-        },
-        {
-          "g": "heavyhash",
-          "i": "heavyhash"
-        },
-        {
-          "g": "blake3_decred",
-          "i": "blake3_decred"
-        },
-        {
-          "g": "verthash",
-          "i": "verthash"
-        },
-        {
-          "g": "firopow",
-          "i": "firopow"
-        },
-        {
-          "g": "evrprogpow",
-          "i": "evrprogpow"
-        },
-        {
-          "g": "xelishashv3",
-          "i": "xelishashv3"
-        },
-        {
-          "g": "phihash",
-          "i": "phihash"
-        },
-        {
-          "g": "qhash",
-          "i": "qhash"
-        },
-        {
-          "g": "xhash",
-          "i": "xhash"
-        },
-        {
-          "g": "progpow_epic",
-          "i": "progpow_epic"
-        },
-        {
-          "g": "progpow_zano",
-          "i": "progpow_zano"
-        },
-        {
-          "g": "cryptonight_gpu",
-          "i": "cryptonight_gpu"
-        },
-        {
-          "g": "cryptonight_turtle",
-          "i": "cryptonight_turtle"
-        },
-        {
-          "g": "pearlhash",
-          "i": "pearlhash"
-        },
-        {
-          "g": "oggpow",
-          "i": "oggpow"
-        },
-        {
-          "g": "argon2d_16000",
-          "i": "argon2d_16000"
-        },
-        {
-          "g": "argon2d_dynamic",
-          "i": "argon2d_dynamic"
-        },
-        {
-          "g": "curvehash",
-          "i": "curvehash"
-        },
-        {
-          "g": "lyra2v2_webchain",
-          "i": "lyra2v2_webchain"
-        },
-        {
-          "g": "yescrypt",
-          "i": "yescrypt"
-        },
-        {
-          "g": "yescryptr8",
-          "i": "yescryptr8"
-        },
-        {
-          "g": "yescryptr16",
-          "i": "yescryptr16"
-        },
-        {
-          "g": "yescryptr32",
-          "i": "yescryptr32"
-        },
-        {
-          "g": "yespower",
-          "i": "yespower"
-        },
-        {
-          "g": "yespowertide",
-          "i": "yespowertide"
-        },
-        {
-          "g": "randomx",
-          "i": "randomx"
-        },
-        {
-          "g": "cpupower",
-          "i": "cpupower"
-        },
-        {
-          "g": "flex",
-          "i": "flex"
-        },
-        {
-          "g": "ghostrider",
-          "i": "ghostrider"
-        },
-        {
-          "g": "mike",
-          "i": "mike"
-        },
-        {
-          "g": "minotaurx",
-          "i": "minotaurx"
-        },
-        {
-          "g": "panthera",
-          "i": "panthera"
-        },
-        {
-          "g": "randomalpha",
-          "i": "randomalpha"
-        },
-        {
-          "g": "randomarq",
-          "i": "randomarq"
-        },
-        {
-          "g": "randomc64",
-          "i": "randomc64"
-        },
-        {
-          "g": "randomepic",
-          "i": "randomepic"
-        },
-        {
-          "g": "randomjuno",
-          "i": "randomjuno"
-        },
-        {
-          "g": "randomscash",
-          "i": "randomscash"
-        },
-        {
-          "g": "randomsnap",
-          "i": "randomsnap"
-        },
-        {
-          "g": "randomvirel",
-          "i": "randomvirel"
-        },
-        {
-          "g": "randomy",
-          "i": "randomy"
-        },
-        {
-          "g": "randomyada",
-          "i": "randomyada"
-        },
-        {
-          "g": "rinhash",
-          "i": "rinhash"
-        },
-        {
-          "g": "verushash",
-          "i": "verushash"
-        },
-        {
-          "g": "yespower2b",
-          "i": "yespower2b"
-        },
-        {
-          "g": "yespoweradvc",
-          "i": "yespoweradvc"
-        },
-        {
-          "g": "yespowereqpay",
-          "i": "yespowereqpay"
-        },
-        {
-          "g": "yespowerinterchained",
-          "i": "yespowerinterchained"
-        },
-        {
-          "g": "yespowerltncg",
-          "i": "yespowerltncg"
-        },
-        {
-          "g": "yespowermgpc",
-          "i": "yespowermgpc"
-        },
-        {
-          "g": "yespowermwc",
-          "i": "yespowermwc"
-        },
-        {
-          "g": "yespowerr16",
-          "i": "yespowerr16"
-        },
-        {
-          "g": "yespowersugar",
-          "i": "yespowersugar"
-        },
-        {
-          "g": "yespowerurx",
-          "i": "yespowerurx"
-        },
-        {
-          "g": "noid",
-          "i": "noid"
-        },
-        {
-          "g": "quantus",
-          "i": "quantus"
-        },
-        {
-          "g": "randomdrgx",
-          "i": "randomdrgx"
-        },
-        {
-          "g": "randompcn",
-          "i": "randompcn"
-        },
-        {
-          "g": "randomzqvx",
-          "i": "randomzqvx"
-        },
-        {
-          "g": "sha256d_csd",
-          "i": "sha256d_csd"
-        },
-        {
-          "g": "neb",
-          "i": "neb"
-        },
-        {
-          "g": "neb_kepler",
-          "i": "neb_kepler"
-        },
-        {
-          "g": "neb_tess",
-          "i": "neb_tess"
-        }
+        { "g": "ethash", "i": "ethash" },
+        { "g": "etchash", "i": "etchash" },
+        { "g": "autolykos2", "i": "autolykos2" },
+        { "g": "kawpow", "i": "kawpow" },
+        { "g": "meowpow", "i": "meowpow" },
+        { "g": "fishhash", "i": "fishhash" },
+        { "g": "heavyhash", "i": "heavyhash" },
+        { "g": "blake3_decred", "i": "blake3_decred" },
+        { "g": "verthash", "i": "verthash" },
+        { "g": "firopow", "i": "firopow" },
+        { "g": "evrprogpow", "i": "evrprogpow" },
+        { "g": "xelishashv3", "i": "xelishashv3" },
+        { "g": "phihash", "i": "phihash" },
+        { "g": "qhash", "i": "qhash" },
+        { "g": "xhash", "i": "xhash" },
+        { "g": "progpow_epic", "i": "progpow_epic" },
+        { "g": "progpow_zano", "i": "progpow_zano" },
+        { "g": "cryptonight_gpu", "i": "cryptonight_gpu" },
+        { "g": "cryptonight_turtle", "i": "cryptonight_turtle" },
+        { "g": "pearlhash", "i": "pearlhash" },
+        { "g": "oggpow", "i": "oggpow" },
+        { "g": "argon2d_16000", "i": "argon2d_16000" },
+        { "g": "argon2d_dynamic", "i": "argon2d_dynamic" },
+        { "g": "curvehash", "i": "curvehash" },
+        { "g": "lyra2v2_webchain", "i": "lyra2v2_webchain" },
+        { "g": "yescrypt", "i": "yescrypt" },
+        { "g": "yescryptr8", "i": "yescryptr8" },
+        { "g": "yescryptr16", "i": "yescryptr16" },
+        { "g": "yescryptr32", "i": "yescryptr32" },
+        { "g": "yespower", "i": "yespower" },
+        { "g": "yespowertide", "i": "yespowertide" },
+        { "g": "randomx", "i": "randomx" },
+        { "g": "cpupower", "i": "cpupower" },
+        { "g": "flex", "i": "flex" },
+        { "g": "ghostrider", "i": "ghostrider" },
+        { "g": "mike", "i": "mike" },
+        { "g": "minotaurx", "i": "minotaurx" },
+        { "g": "panthera", "i": "panthera" },
+        { "g": "randomalpha", "i": "randomalpha" },
+        { "g": "randomarq", "i": "randomarq" },
+        { "g": "randomc64", "i": "randomc64" },
+        { "g": "randomepic", "i": "randomepic" },
+        { "g": "randomjuno", "i": "randomjuno" },
+        { "g": "randomscash", "i": "randomscash" },
+        { "g": "randomsnap", "i": "randomsnap" },
+        { "g": "randomvirel", "i": "randomvirel" },
+        { "g": "randomy", "i": "randomy" },
+        { "g": "randomyada", "i": "randomyada" },
+        { "g": "rinhash", "i": "rinhash" },
+        { "g": "verushash", "i": "verushash" },
+        { "g": "yespower2b", "i": "yespower2b" },
+        { "g": "yespoweradvc", "i": "yespoweradvc" },
+        { "g": "yespowereqpay", "i": "yespowereqpay" },
+        { "g": "yespowerinterchained", "i": "yespowerinterchained" },
+        { "g": "yespowerltncg", "i": "yespowerltncg" },
+        { "g": "yespowermgpc", "i": "yespowermgpc" },
+        { "g": "yespowermwc", "i": "yespowermwc" },
+        { "g": "yespowerr16", "i": "yespowerr16" },
+        { "g": "yespowersugar", "i": "yespowersugar" },
+        { "g": "yespowerurx", "i": "yespowerurx" },
+        { "g": "noid", "i": "noid" },
+        { "g": "quantus", "i": "quantus" },
+        { "g": "randomdrgx", "i": "randomdrgx" },
+        { "g": "randompcn", "i": "randompcn" },
+        { "g": "randomzqvx", "i": "randomzqvx" },
+        { "g": "sha256d_csd", "i": "sha256d_csd" },
+        { "g": "neb", "i": "neb" },
+        { "g": "neb_kepler", "i": "neb_kepler" },
+        { "g": "neb_tess", "i": "neb_tess" }
       ],
       "versions": {
         "3.9.2": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/srbminer-3.9.2.tar.gz",
@@ -1130,130 +615,37 @@
       "name": "XMRig",
       "latest": "6.27.0",
       "algos": [
-        {
-          "g": "cryptonight",
-          "i": "cn/0"
-        },
-        {
-          "g": "cryptonight_v7",
-          "i": "cn/1"
-        },
-        {
-          "g": "cryptonight_v8",
-          "i": "cn/2"
-        },
-        {
-          "g": "cryptonight_r",
-          "i": "cn/r"
-        },
-        {
-          "g": "cn/fast",
-          "i": "cn/fast"
-        },
-        {
-          "g": "cn/half",
-          "i": "cn/half"
-        },
-        {
-          "g": "cn/xao",
-          "i": "cn/xao"
-        },
-        {
-          "g": "cn/rto",
-          "i": "cn/rto"
-        },
-        {
-          "g": "cn/rwz",
-          "i": "cn/rwz"
-        },
-        {
-          "g": "cn/zls",
-          "i": "cn/zls"
-        },
-        {
-          "g": "cn/double",
-          "i": "cn/double"
-        },
-        {
-          "g": "cn/ccx",
-          "i": "cn/ccx"
-        },
-        {
-          "g": "cn-lite/0",
-          "i": "cn-lite/0"
-        },
-        {
-          "g": "cn-lite/1",
-          "i": "cn-lite/1"
-        },
-        {
-          "g": "cn-heavy/0",
-          "i": "cn-heavy/0"
-        },
-        {
-          "g": "cn-heavy/tube",
-          "i": "cn-heavy/tube"
-        },
-        {
-          "g": "cn-heavy/xhv",
-          "i": "cn-heavy/xhv"
-        },
-        {
-          "g": "cryptonight_turtle",
-          "i": "cn-pico"
-        },
-        {
-          "g": "cn-pico/tlo",
-          "i": "cn-pico/tlo"
-        },
-        {
-          "g": "cryptonight_upx2",
-          "i": "cn/upx2"
-        },
-        {
-          "g": "randomx",
-          "i": "rx/0"
-        },
-        {
-          "g": "randomxv2",
-          "i": "rx/2"
-        },
-        {
-          "g": "randomwow",
-          "i": "rx/wow"
-        },
-        {
-          "g": "randomarq",
-          "i": "rx/arq"
-        },
-        {
-          "g": "randomgraft",
-          "i": "rx/graft"
-        },
-        {
-          "g": "randomsfx",
-          "i": "rx/sfx"
-        },
-        {
-          "g": "randomyada",
-          "i": "rx/yada"
-        },
-        {
-          "g": "argon2/chukwa",
-          "i": "argon2/chukwa"
-        },
-        {
-          "g": "argon2/chukwav2",
-          "i": "argon2/chukwav2"
-        },
-        {
-          "g": "argon2/ninja",
-          "i": "argon2/ninja"
-        },
-        {
-          "g": "ghostrider",
-          "i": "ghostrider"
-        }
+        { "g": "cryptonight", "i": "cn/0" },
+        { "g": "cryptonight_v7", "i": "cn/1" },
+        { "g": "cryptonight_v8", "i": "cn/2" },
+        { "g": "cryptonight_r", "i": "cn/r" },
+        { "g": "cn/fast", "i": "cn/fast" },
+        { "g": "cn/half", "i": "cn/half" },
+        { "g": "cn/xao", "i": "cn/xao" },
+        { "g": "cn/rto", "i": "cn/rto" },
+        { "g": "cn/rwz", "i": "cn/rwz" },
+        { "g": "cn/zls", "i": "cn/zls" },
+        { "g": "cn/double", "i": "cn/double" },
+        { "g": "cn/ccx", "i": "cn/ccx" },
+        { "g": "cn-lite/0", "i": "cn-lite/0" },
+        { "g": "cn-lite/1", "i": "cn-lite/1" },
+        { "g": "cn-heavy/0", "i": "cn-heavy/0" },
+        { "g": "cn-heavy/tube", "i": "cn-heavy/tube" },
+        { "g": "cn-heavy/xhv", "i": "cn-heavy/xhv" },
+        { "g": "cryptonight_turtle", "i": "cn-pico" },
+        { "g": "cn-pico/tlo", "i": "cn-pico/tlo" },
+        { "g": "cryptonight_upx2", "i": "cn/upx2" },
+        { "g": "randomx", "i": "rx/0" },
+        { "g": "randomxv2", "i": "rx/2" },
+        { "g": "randomwow", "i": "rx/wow" },
+        { "g": "randomarq", "i": "rx/arq" },
+        { "g": "randomgraft", "i": "rx/graft" },
+        { "g": "randomsfx", "i": "rx/sfx" },
+        { "g": "randomyada", "i": "rx/yada" },
+        { "g": "argon2/chukwa", "i": "argon2/chukwa" },
+        { "g": "argon2/chukwav2", "i": "argon2/chukwav2" },
+        { "g": "argon2/ninja", "i": "argon2/ninja" },
+        { "g": "ghostrider", "i": "ghostrider" }
       ],
       "versions": {
         "6.27.0": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/xmrig-6.27.0.tar.gz",
