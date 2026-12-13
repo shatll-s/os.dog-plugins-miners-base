@@ -6,7 +6,7 @@
     {
       "id": "bzminer",
       "name": "BzMiner",
-      "latest": "100.84",
+      "latest": "100.96",
       "algos": [
         { "g": "c29", "i": "c29" },
         { "g": "cn-heavy/0", "i": "cn-heavy/0" },
@@ -43,9 +43,18 @@
         { "g": "bramring", "i": "bramring" },
         { "g": "bcbo", "i": "bcbo" },
         { "g": "bitcoboost", "i": "bitcoboost" },
-        { "g": "x16rv2", "i": "x16rv2" }
+        { "g": "x16rv2", "i": "x16rv2" },
+        { "g": "neb", "i": "neb" },
+        { "g": "neb_kepler", "i": "neb_kepler" },
+        { "g": "neb_tess", "i": "neb_tess" },
+        { "g": "nebhash", "i": "nebhash" },
+        { "g": "nebhash-v2", "i": "nebhash-v2" },
+        { "g": "nebhash2", "i": "nebhash2" },
+        { "g": "nebhash_kepler", "i": "nebhash_kepler" },
+        { "g": "nebhash_tess", "i": "nebhash_tess" }
       ],
       "versions": {
+        "100.96": "https://github.com/shatll-s/os.dog-plugins-miners-base/releases/download/bzminer-100.96/bzminer-100.96.tar.gz",
         "100.84": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/bzminer-100.84.tar.gz",
         "100.83": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/bzminer-100.83.tar.gz",
         "100.82": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/bzminer-100.82.tar.gz",
@@ -101,6 +110,16 @@
           "bcbo": 1,
           "bitcoboost": 1,
           "x16rv2": 1
+        },
+        "100.96": {
+          "neb": 1,
+          "neb_kepler": 1,
+          "neb_tess": 1,
+          "nebhash": 1,
+          "nebhash-v2": 1,
+          "nebhash2": 1,
+          "nebhash_kepler": 1,
+          "nebhash_tess": 1
         }
       }
     },

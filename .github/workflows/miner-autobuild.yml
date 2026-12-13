@@ -37,6 +37,44 @@ jobs:
           if [ -d "miners/$MINER" ]; then bash -n "miners/$MINER/miner" "miners/$MINER/stats"; fi
           python3 .github/scripts/test_miners.py
           git diff --check
+      - name: Publish oversized BzMiner package as a release asset
+        if: inputs.miner == 'bzminer'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MINER: ${{ inputs.miner }}
+        run: |
+          set -euo pipefail
+          VERSION=$(jq -r --arg id "$MINER" '.miners[] | select(.id == $id) | .latest' manifest.json)
+          ARCHIVE="releases/$MINER-$VERSION.tar.gz"
+          [ -f "$ARCHIVE" ] || exit 0
+          SIZE=$(stat -c %s "$ARCHIVE")
+          # GitHub rejects normal Git blobs at 100 MiB. Keep a margin and
+          # publish larger install packages as downloadable Release assets.
+          if [ "$SIZE" -lt 95000000 ]; then exit 0; fi
+          TAG="$MINER-$VERSION"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "$ARCHIVE" --clobber
+          else
+            gh release create "$TAG" "$ARCHIVE" --title "$MINER $VERSION package" \
+              --notes "os.dog package for $MINER $VERSION. The package is attached as a release asset because it exceeds GitHub's per-file Git limit."
+          fi
+          python3 - "$MINER" "$VERSION" <<'PY'
+          import json, sys
+          from pathlib import Path
+          from update_manifest import dump
+          miner, version = sys.argv[1:]
+          path = Path("manifest.json")
+          manifest = json.loads(path.read_text())
+          entry = next(item for item in manifest["miners"] if item["id"] == miner)
+          entry["versions"][version] = (
+              f"https://github.com/${{ github.repository }}/releases/download/"
+              f"{miner}-{version}/{miner}-{version}.tar.gz")
+          path.write_text(dump(manifest))
+          PY
+          # The packaged release contains the new binary. Do not commit the
+          # oversized standalone binary or package archive to the Git tree.
+          git restore --source=HEAD -- "miners/$MINER/$MINER"
+          rm "$ARCHIVE"
       - name: Commit and push
         env:
           MINER: ${{ inputs.miner }}
@@ -45,7 +83,8 @@ jobs:
           set -euo pipefail
           VERSION=$(jq -r --arg id "$MINER" '.miners[] | select(.id == $id) | .latest' manifest.json)
           git add manifest.json
-          if [ -d "miners/$MINER" ]; then git add "miners/$MINER" "releases/$MINER-$VERSION.tar.gz"; fi
+          if [ -d "miners/$MINER" ]; then git add "miners/$MINER"; fi
+          if [ -f "releases/$MINER-$VERSION.tar.gz" ]; then git add "releases/$MINER-$VERSION.tar.gz"; fi
           if git diff --cached --quiet; then echo "Already current"; exit 0; fi
           if [ "$DRY_RUN" = "true" ]; then
             git diff --cached --stat
