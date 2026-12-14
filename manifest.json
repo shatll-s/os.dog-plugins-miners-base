@@ -395,7 +395,7 @@
     {
       "id": "srbminer",
       "name": "SRBMiner-Multi",
-      "latest": "3.9.5",
+      "latest": "3.9.6",
       "algos": [
         { "g": "ethash", "i": "ethash" },
         { "g": "etchash", "i": "etchash" },
@@ -417,7 +417,6 @@
         { "g": "cryptonight_gpu", "i": "cryptonight_gpu" },
         { "g": "cryptonight_turtle", "i": "cryptonight_turtle" },
         { "g": "pearlhash", "i": "pearlhash" },
-        { "g": "oggpow", "i": "oggpow" },
         { "g": "argon2d_16000", "i": "argon2d_16000" },
         { "g": "argon2d_dynamic", "i": "argon2d_dynamic" },
         { "g": "curvehash", "i": "curvehash" },
@@ -467,6 +466,7 @@
         { "g": "randomzecnero", "i": "randomzecnero" }
       ],
       "versions": {
+        "3.9.6": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/srbminer-3.9.6.tar.gz",
         "3.9.5": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/srbminer-3.9.5.tar.gz",
         "3.9.4": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/srbminer-3.9.4.tar.gz",
         "3.9.3": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/srbminer-3.9.3.tar.gz",
