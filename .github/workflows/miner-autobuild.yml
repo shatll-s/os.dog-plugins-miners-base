@@ -12,6 +12,10 @@ on:
       dry_run:
         type: string
         default: 'false'
+    secrets:
+      release_token:
+        description: Token with Contents: write permission for publishing oversized package assets.
+        required: false
 
 permissions:
   contents: write
@@ -40,7 +44,7 @@ jobs:
       - name: Publish oversized BzMiner package as a release asset
         if: inputs.miner == 'bzminer'
         env:
-          GH_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ secrets.release_token || github.token }}
           MINER: ${{ inputs.miner }}
         run: |
           set -euo pipefail

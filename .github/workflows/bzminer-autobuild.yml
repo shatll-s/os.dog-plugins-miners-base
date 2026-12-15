@@ -1,8 +1,6 @@
 name: BzMiner auto-build
 
 on:
-  schedule:
-    - cron: '6-59/10 * * * *'
   workflow_dispatch:
     inputs:
       version:
@@ -28,3 +26,5 @@ jobs:
       miner: bzminer
       version: ${{ github.event.inputs.version || '' }}
       dry_run: ${{ github.event.inputs.dry_run || 'false' }}
+    secrets:
+      release_token: ${{ secrets.BZMINER_RELEASE_TOKEN }}
