@@ -14,7 +14,7 @@ on:
         default: 'false'
     secrets:
       release_token:
-        description: Token with Contents: write permission for publishing oversized package assets.
+        description: 'Token with Contents: write permission for publishing oversized package assets.'
         required: false
 
 permissions:
