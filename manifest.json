@@ -256,7 +256,7 @@
     {
       "id": "nekominer",
       "name": "nekominer",
-      "latest": "0.23.2",
+      "latest": "0.23.4",
       "algos": [
         { "g": "quantus", "i": "quantus" },
         { "g": "btxv4", "i": "btxv4" },
@@ -272,6 +272,8 @@
         { "g": "shbeebhash", "i": "shbeebhash" }
       ],
       "versions": {
+        "0.23.4": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/nekominer-0.23.4.tar.gz",
+        "0.23.3": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/nekominer-0.23.3.tar.gz",
         "0.23.2": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/nekominer-0.23.2.tar.gz",
         "0.23.1": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/nekominer-0.23.1.tar.gz",
         "0.23.0": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/nekominer-0.23.0.tar.gz",
