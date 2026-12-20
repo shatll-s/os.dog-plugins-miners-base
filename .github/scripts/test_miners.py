@@ -456,21 +456,32 @@ class PackageTests(unittest.TestCase):
         manifest = json.loads((ROOT / "manifest.json").read_text())
         for miner in ("xmrig", "onezerominer", "bzminer", "rgminer"):
             entry = next(m for m in manifest["miners"] if m["id"] == miner)
-            with self.subTest(miner=miner), tarfile.open(ROOT / "releases" / f"{miner}-{entry['latest']}.tar.gz") as tar:
-                allowed = {"./miner", "./stats", "./profile.sh", "./" + miner, "./files.md5"}
-                if miner == "xmrig":
-                    allowed.add("./LICENSE")
-                elif miner == "bzminer":
-                    allowed.add("./THIRD_PARTY_NOTICES.txt")
-                self.assertEqual(set(tar.getnames()), allowed)
-                checksums = tar.extractfile("./files.md5").read().decode()
-                for line in checksums.splitlines():
-                    digest, name = line.split(maxsplit=1)
-                    data = tar.extractfile(name).read()
-                    self.assertEqual(hashlib.md5(data).hexdigest(), digest)
-                    self.assertEqual(data, (ROOT / "miners" / miner / name.removeprefix("./")).read_bytes())
-                for name in ("miner", "stats", miner):
-                    self.assertTrue(tar.getmember("./" + name).mode & 0o111)
+            version = entry["latest"]
+            archive = ROOT / "releases" / f"{miner}-{version}.tar.gz"
+            with self.subTest(miner=miner):
+                if not archive.is_file() and miner == "bzminer":
+                    # Oversized BzMiner packages are stored as GitHub Release
+                    # assets because Git rejects blobs over 100 MiB.
+                    url = entry["versions"][version]
+                    self.assertTrue(url.startswith("https://github.com/"))
+                    self.assertIn(f"/releases/download/bzminer-{version}/bzminer-{version}.tar.gz", url)
+                    continue
+                tar = tarfile.open(archive)
+                with tar:
+                    allowed = {"./miner", "./stats", "./profile.sh", "./" + miner, "./files.md5"}
+                    if miner == "xmrig":
+                        allowed.add("./LICENSE")
+                    elif miner == "bzminer":
+                        allowed.add("./THIRD_PARTY_NOTICES.txt")
+                    self.assertEqual(set(tar.getnames()), allowed)
+                    checksums = tar.extractfile("./files.md5").read().decode()
+                    for line in checksums.splitlines():
+                        digest, name = line.split(maxsplit=1)
+                        data = tar.extractfile(name).read()
+                        self.assertEqual(hashlib.md5(data).hexdigest(), digest)
+                        self.assertEqual(data, (ROOT / "miners" / miner / name.removeprefix("./")).read_bytes())
+                    for name in ("miner", "stats", miner):
+                        self.assertTrue(tar.getmember("./" + name).mode & 0o111)
 
 
 if __name__ == "__main__":
