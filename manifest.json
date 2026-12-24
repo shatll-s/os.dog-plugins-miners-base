@@ -407,7 +407,7 @@
     {
       "id": "srbminer",
       "name": "SRBMiner-Multi",
-      "latest": "3.9.9",
+      "latest": "4.0.0",
       "algos": [
         { "g": "ethash", "i": "ethash" },
         { "g": "etchash", "i": "etchash" },
@@ -478,9 +478,12 @@
         { "g": "randomzecnero", "i": "randomzecnero" },
         { "g": "emberpow", "i": "emberpow" },
         { "g": "randomscruple", "i": "randomscruple" },
-        { "g": "z0", "i": "z0" }
+        { "g": "z0", "i": "z0" },
+        { "g": "randommachina", "i": "randommachina" },
+        { "g": "randomopca", "i": "randomopca" }
       ],
       "versions": {
+        "4.0.0": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/srbminer-4.0.0.tar.gz",
         "3.9.9": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/srbminer-3.9.9.tar.gz",
         "3.9.8": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/srbminer-3.9.8.tar.gz",
         "3.9.7": "https://raw.githubusercontent.com/shatll-s/os.dog-plugins-miners-base/main/releases/srbminer-3.9.7.tar.gz",
@@ -664,6 +667,10 @@
         },
         "3.9.9": {
           "z0": 2
+        },
+        "4.0.0": {
+          "randommachina": 0.85,
+          "randomopca": 0.85
         }
       }
     },
