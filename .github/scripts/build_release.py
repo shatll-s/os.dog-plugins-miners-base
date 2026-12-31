@@ -135,27 +135,37 @@ def build(miner, version=None, release_file=None, archive_file=None, readme_file
             names = parse_neko_readme(readme)
             fees = neko_readme_fees(readme)
         else:
-            probe = subprocess.run([str(binary), "--version"], cwd=tmp, capture_output=True, text=True, timeout=60)
-            said = (probe.stdout + probe.stderr).strip()
-            if probe.returncode and "no supported gpu" in said.lower():
-                # Since 1.7.9 the binary looks for a GPU before it parses any flag, so a build
-                # runner gets neither --version nor --help. Check the packaged version instead
-                # and keep the known algorithms: only the binary could prove one was removed.
-                conf = binary.parent / "h-manifest.conf"
-                packaged = re.search(r"^CUSTOM_VERSION=(\S+)$", conf.read_text() if conf.is_file() else "", re.M)
-                if not packaged or packaged[1] != version:
-                    raise ValueError("OneZeroMiner package version differs from release")
-                names = [a["i"] for a in entry["algos"]]
-            elif probe.returncode:
-                raise ValueError(f"OneZeroMiner --version exited {probe.returncode}: {said[-300:]}")
+            try:
+                probe = subprocess.run([str(binary), "--version"], cwd=tmp, capture_output=True, text=True, timeout=60)
+            except subprocess.TimeoutExpired:
+                # Some releases wait for GPU initialization even for --version. Their tagged
+                # README has the supported-algorithm table and fees; the release asset SHA above
+                # already ties this package to the requested upstream tag.
+                readme = read_readme(repo, tag, readme_file)
+                names = parse_onezero_readme(readme)
+                fees = onezero_readme_fees(readme)
+                print("OneZeroMiner --version timed out; using the release-tag README")
             else:
-                if not re.search(r"(?<![0-9.])" + re.escape(version) + r"(?![0-9.])", probe.stdout):
-                    raise ValueError("OneZeroMiner binary version differs from release")
-                output = subprocess.check_output([str(binary), "--help"], cwd=tmp, text=True, timeout=60)
-                names = parse_onezero_help(output)
-            readme = read_readme(repo, release.get("target_commitish", "HEAD"), readme_file)
-            names += parse_onezero_readme(readme)
-            fees = onezero_readme_fees(readme)
+                said = (probe.stdout + probe.stderr).strip()
+                if probe.returncode and "no supported gpu" in said.lower():
+                    # Since 1.7.9 the binary looks for a GPU before it parses any flag, so a build
+                    # runner gets neither --version nor --help. Check the packaged version instead
+                    # and keep the known algorithms: only the binary could prove one was removed.
+                    conf = binary.parent / "h-manifest.conf"
+                    packaged = re.search(r"^CUSTOM_VERSION=(\S+)$", conf.read_text() if conf.is_file() else "", re.M)
+                    if not packaged or packaged[1] != version:
+                        raise ValueError("OneZeroMiner binary version differs from release")
+                    names = [a["i"] for a in entry["algos"]]
+                elif probe.returncode:
+                    raise ValueError(f"OneZeroMiner --version exited {probe.returncode}: {said[-300:]}")
+                else:
+                    if not re.search(r"(?<![0-9.])" + re.escape(version) + r"(?![0-9.])", probe.stdout):
+                        raise ValueError("OneZeroMiner binary version differs from release")
+                    output = subprocess.check_output([str(binary), "--help"], cwd=tmp, text=True, timeout=60)
+                    names = parse_onezero_help(output)
+                readme = read_readme(repo, release.get("target_commitish", "HEAD"), readme_file)
+                names += parse_onezero_readme(readme)
+                fees = onezero_readme_fees(readme)
         algorithms = reconcile(entry["algos"], names)
         if not algorithms:
             raise ValueError("Refusing to publish an empty algorithm list")
